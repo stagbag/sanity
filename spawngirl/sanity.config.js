@@ -5,9 +5,9 @@ import {schemaTypes} from './schemaTypes'
 
 export default defineConfig({
   name: 'default',
-  title: 'beverage2000.net',
+  title: 'spawngirl',
 
-  projectId: 'g4thx2us',
+  projectId: 'tisp94n2',
   dataset: 'production',
 
   plugins: [structureTool(), visionTool()],
