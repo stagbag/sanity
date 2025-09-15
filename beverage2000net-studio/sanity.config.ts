@@ -41,7 +41,7 @@ export default defineConfig({
 				options: {
              		dateFormat: "MM-DD-YYYY"
             	}
-				}
+				},
 				{
 				title:"Full Size Image",
             	name: "fullsize",
@@ -86,9 +86,9 @@ export default defineConfig({
 				of: [{type: "block"}]
 				}
 			]
-		}
+		},
 
-
+//would start comment here
       //CONTENT TYPE: BLOG POST
 		{
         title: "Blog Post",
@@ -280,7 +280,7 @@ export default defineConfig({
 				description: "self or other"
 			}
 		]
-	}
+	} //would end comment here
     ]
   }
 })

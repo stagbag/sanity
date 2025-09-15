@@ -13,6 +13,24 @@ export default defineConfig({
   plugins: [structureTool(), visionTool()],
 
   schema: {
-    types: schemaTypes,
+	types:[
+
+	{
+		title:"Portfolio Item",
+		name:"portfolioItem",
+		type:"document",
+		fields: [ 
+			
+			{ title: "Alt text", name:"alt", type:"string" },
+
+			{ title: "Image Small", name:"imgSmall", type:"image" },
+			
+			{ title: "Image Full", name:"imgFull", type:"image" } 
+			
+			 ]
+	}		
+
+	]
   },
+
 })
